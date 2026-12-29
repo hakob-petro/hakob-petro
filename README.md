@@ -25,10 +25,3 @@ I hold an MSc in Applied Mathematics and Computer Science from the Moscow Instit
 | **Inference** | vLLM, TensorRT, TEI |
 | **RL and agents** | Gymnasium, Harbor, PydanticAI, OpenAI API |
 | **Systems** | Linux, Docker, MPI, OpenMP, Tailscale/Headscale |
-
-## Personal projects
-
-- [forward-forward](https://github.com/hakob-petro/forward-forward): Hinton's forward-forward training algorithm in PyTorch
-- [ProjectedGradientDescent](https://github.com/hakob-petro/ProjectedGradientDescent): a custom PyTorch optimizer for projected gradient descent
-- [Parallel-Programming](https://github.com/hakob-petro/Parallel-Programming): MPI and pthreads programs, including a finite-difference PDE solver
-- [SpinLocks](https://github.com/hakob-petro/SpinLocks): TTAS and ticket lock implementations in C++
