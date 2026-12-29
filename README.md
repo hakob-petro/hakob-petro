@@ -1,20 +1,34 @@
-<h2>Hey there! I'm Hakob</h2>
+# Hakob Petrosyan
 
-<!-- ## 👋 &nbsp;Hey there! I'm Aditya -->
+**Machine Learning Engineer | LLM training, RL post-training, and inference optimization**
 
-### &nbsp;About me
+[Résumé](https://github.com/hakob-petro/hakob-petro/blob/master/HPResume.pdf) · [LinkedIn](https://www.linkedin.com/in/jacpetro/) · [Email](mailto:jacpetrosyan@gmail.com) · [Telegram](https://t.me/jacpetro)
 
-💼 &nbsp;Accelerating and optimizating AI with distributed training.\
-🎓 &nbsp;Master's degree in Computer Science and Mathematics at [MIPT](https://mipt.ru/en/education).\
-🏅 &nbsp;Ex winner of the final part of the Republican Olympiad of Armenia in the disciplines of mathematics, physics, astronomy.\
-✉️ &nbsp;Feel free to shoot me an email at jacpetrosyan@gmail.com! I'll try to respond as soon as I can.\
-💡 &nbsp;Please have a look at my [Résumé](https://github.com/hakob-petro/hakob-petro/blob/master/HPResume.pdf) for more details about me. I'm open to feedback and suggestions!
+I work on the LLM training and inference stack: distributed training, parameter-efficient fine-tuning, RL post-training, and faster inference. I'm currently a Member of Technical Staff at [OpenRefinery](https://openrefinery.ai/), where I evaluate datasets, benchmarks, and RL environments used to train AI models.
 
-### &nbsp;Connect with me
+I hold an MSc in Applied Mathematics and Computer Science from the Moscow Institute of Physics and Technology (MIPT), and I'm a winner of Armenia's national olympiads in mathematics, physics, and astronomy.
 
-<p align="center">
-<a href="https://www.linkedin.com/in/jacpetro/"><img alt="Static Badge" src="https://img.shields.io/badge/Hakob_Petrosyan-0077B5?style=flat&logo=Linkedin&logoColor=white&link=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fjacpetro%2F"></a>
-<a href="jacpetrosyan@gmail.com"><img alt="Static Badge" src="https://img.shields.io/badge/jacpetrosyan%40gmail.com-D14836?style=flat&logo=GMail&logoColor=white"></a>
-<a href="https://t.me/jacpetro"><img alt="Static Badge" src="https://img.shields.io/badge/jacpetro-2AABEE?style=flat&logo=Telegram&logoColor=white">
-</a>
-</p>
+## Selected work
+
+- **RL environments:** Designed and shipped training environments for agentic ML engineering tasks, covering task design, grading rubrics, verification logic, and defenses against reward hacking.
+- **Distributed training:** Parallelized LLM training with tensor, pipeline, and data parallelism using Megatron-LM, DeepSpeed, and FSDP, on clusters of up to 5 nodes with 8×H100 each.
+- **Post-training:** Fine-tuned open-source LLMs with LoRA and QLoRA across SFT, DPO, ORPO, and GRPO, including reasoning models for medical and chemistry tasks.
+- **Inference:** Raised the throughput of an internal inference engine by 1.7× to 3.5× with speculative decoding (EAGLE, Medusa, ReDrafter).
+- **Benchmarks and data quality:** Reviewed Terminal-Bench-Science tasks with domain experts from Stanford and other institutions, and built infrastructure for parallel experiments and repeatable data checks.
+
+## Technical skills
+
+| Area | Tools |
+| :--- | :--- |
+| **Languages and frameworks** | Python, PyTorch, JAX, Flax, Optax |
+| **Training and post-training** | DeepSpeed, FSDP, Transformers, TRL, PEFT, MS-Swift, Torchtune |
+| **Inference** | vLLM, TensorRT, TEI |
+| **RL and agents** | Gymnasium, Harbor, PydanticAI, OpenAI API |
+| **Systems** | Linux, Docker, MPI, OpenMP, Tailscale/Headscale |
+
+## Personal projects
+
+- [forward-forward](https://github.com/hakob-petro/forward-forward): Hinton's forward-forward training algorithm in PyTorch
+- [ProjectedGradientDescent](https://github.com/hakob-petro/ProjectedGradientDescent): a custom PyTorch optimizer for projected gradient descent
+- [Parallel-Programming](https://github.com/hakob-petro/Parallel-Programming): MPI and pthreads programs, including a finite-difference PDE solver
+- [SpinLocks](https://github.com/hakob-petro/SpinLocks): TTAS and ticket lock implementations in C++
